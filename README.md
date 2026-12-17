@@ -1,19 +1,32 @@
-## Assets & Credits
+# Neon Horizon
 
-### Character Assets
+A neon-styled 2D platformer set in a futuristic cyberpunk world.
 
-The game uses character sprites from Little Monsters — Character Pack 01 by Ruby's Studio.
+## About the Game
 
-The asset pack includes:
+**Neon Horizon** is a 2D platformer where players explore a futuristic world filled with glowing neon environments, challenging obstacles, and dangerous platforms.
 
-10 animated 2D characters.
+The game is planned to feature approximately **10 levels**, each offering new challenges and unique environments.
 
-8 animation states per character (Idle, Happy, Cry, Walk, Attack, Jump, Hit, Death).
+## Features
 
-Matching projectile sprites.
+- 🌆 Cyberpunk-inspired neon aesthetic
+- 🎮 2D platforming gameplay
+- ⚡ 10 planned levels
+- 🏙️ Futuristic environments
+- 🎯 Increasing difficulty as you progress
 
-Unity prefabs, Animator Controllers and Animation Clips.
+## Screenshots
 
-The character sprites and animations are used as third-party assets and remain the property of their original creator.
+Coming soon...
 
-Credits: Ruby's Studio — Little Monsters Character Pack 01.
+## Development
+
+The game is currently in development.
+
+More features, levels, and gameplay elements will be added as development progresses.
+
+## Tech Stack
+
+- Unity
+- C#
